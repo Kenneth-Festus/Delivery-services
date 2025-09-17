@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festino's Delivery Services</title>
+    <link rel="stylesheet" href="./asset/css/style.css">
+    <link rel="stylesheet" href="./asset/css/all.min.css">
+</head>
+<body>
+    <header>
+         <div class="logo">Festino's Delivery</div>
+        <nav>
+            <ul>
+                <li><a href="./home.html">Home</a></li>
+                <li><a href="./about.html">About us</a></li>
+                <li><a href="./menu.html">Menu</a></li>
+                <li><a href="./delivery.html">Delivery & Order</a></li>
+                <!-- <li><a href="./order.html">Order now</a></li> -->
+                <li><a href="./contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="delivery-container">
+        <h1>🚚 Fast Gadget Delivery</h1>
+        <p>Order your gadgets now and get them delivered to your doorstep!</p>
+
+
+        <form action="#" method="post" class="delivery-form">
+            <!-- Customer Info -->
+            <h2><i class="fas fa-user"></i> Customer Information</h2>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+
+            <!-- Delivery Info -->
+            <h2><i class="fas fa-map-marker-alt"></i> Delivery Details</h2>
+            <label for="address">Delivery Address:</label>
+            <textarea id="address" name="address" rows="3" placeholder="Enter your full delivery address" required></textarea>
+
+            <label for="gadget">Select Gadget:</label>
+            <select id="gadget" name="gadget" required>
+                <option value="">-- Choose a Gadget --</option>
+                <option value="smartphone">Smartphone</option>
+                <option value="laptop">Laptop</option>
+                <option value="tablet">Tablet</option>
+                <option value="headphones">Headphones</option>
+                <option value="smartwatch">Smartwatch</option>
+            </select>
+
+            <!-- Delivery Options -->
+            <label for="delivery">Delivery Speed:</label>
+            <select id="delivery" name="delivery" required>
+                <option value="standard">Standard (2-3 days)</option>
+                <option value="express">Express (24 hours)</option>
+            </select>
+
+            <!-- Payment -->
+            <h2><i class="fas fa-credit-card"></i> Payment Method</h2>
+            <label>
+                <input type="radio" name="payment" value="cod" checked> Cash on Delivery
+            </label>
+            <label>
+                <input type="radio" name="payment" value="transfer"> Bank Transfer
+            </label>
+            <label>
+                <input type="radio" name="payment" value="online"> Online Payment
+            </label>
+
+            <!-- Submit Button -->
+            <button type="submit" class="order-btns">Place Order</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; Festino's delivery services 2025 | All right reserved</p>
+                <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+    </footer>
+</body>
+</html>
